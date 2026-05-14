@@ -1,0 +1,18 @@
+AppData/
+OneDrive/
+Desktop/
+Documents/
+Downloads/
+Pictures/
+Videos/
+Music/
+Contacts/
+Favorites/
+Links/
+Searches/
+Saved Games/
+node_modules/
+.npm/
+.cache/
+*.tmp
+*.log
